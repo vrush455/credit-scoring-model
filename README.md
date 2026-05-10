@@ -1,15 +1,27 @@
 # Credit Scoring Model 🏦
 
 ## Objective
-Predict creditworthiness using past financial data.
+Predict creditworthiness of individuals using past financial data.
 
 ## Dataset
 German Credit Dataset - 1000 samples, 21 features
+Source: Kaggle
 
-## Models Used
-- Logistic Regression - 72% accuracy
-- Decision Tree - 71% accuracy  
-- Random Forest - 78% accuracy ✅ Best Model
+## Approach
+Classification algorithms to predict good/bad credit risk.
 
-## Key Metrics
-- Best ROC-AUC: 0.796 (Random Forest)
+## Models & Results
+| Model | Accuracy | ROC-AUC |
+|---|---|---|
+| Logistic Regression | 72% | 0.718 |
+| Decision Tree | 71% | 0.635 |
+| Random Forest | 78% | 0.796 |
+
+## Best Model
+Random Forest with 78% accuracy and 0.796 ROC-AUC
+
+## Tools Used
+- Python 3.9
+- pandas, scikit-learn
+- matplotlib, seaborn
+- Jupyter Notebook
